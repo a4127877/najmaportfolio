@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Najmo yuusuf | Nursing Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: #f4f8fb;
+      --primary: #0b7285;
+      --primary-700: #095c6b;
+      --accent: #74c0fc;
+      --text: #102027;
+      --muted: #6b7280;
+      --card: #ffffff;
+      --radius: 12px;
+      --max-width: 1100px;
+    }
+
+    /* ---------- RESET ---------- */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family: 'Inter', Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height:1.6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    .wrap{max-width:var(--max-width);margin:0 auto;padding:0 20px}
+
+    /* ---------- NAV ---------- */
+    nav{background:linear-gradient(90deg,var(--primary),var(--accent));padding:16px 24px;box-shadow:0 6px 18px rgba(11,114,133,0.08)}
+    nav .wrap{display:flex;align-items:center;justify-content:space-between}
+    nav h1{color:#fff;font-weight:700;letter-spacing:0.2px}
+    nav ul{list-style:none;display:flex;gap:18px;align-items:center}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;font-weight:600}
+    nav a:hover{opacity:0.9}
+
+    /* ---------- HERO ---------- */
+    .hero{display:flex;align-items:center;gap:40px;padding:64px 0;background:linear-gradient(135deg,var(--primary),#1aa0c6);color:#fff;border-bottom-left-radius:20px;border-bottom-right-radius:20px}
+    .hero-content{max-width:640px}
+    .hero h2{font-size:40px;line-height:1.05;margin-bottom:12px}
+    .lead{font-size:18px;opacity:0.95;margin-bottom:12px}
+    .hero p{font-size:16px;color:rgba(255,255,255,0.92)}
+
+    .hero-image{width:360px;height:360px;object-fit:cover;border-radius:16px;box-shadow:0 18px 40px rgba(2,48,60,0.18);border:4px solid rgba(255,255,255,0.06)}
+
+    .btn-primary{display:inline-block;margin-top:12px;padding:10px 18px;background:#fff;color:var(--primary);border-radius:10px;text-decoration:none;font-weight:700;box-shadow:0 8px 20px rgba(11,114,133,0.12)}
+    .btn-primary:hover{transform:translateY(-2px);transition:all .18s ease}
+
+    @media (max-width:900px){
+      .hero{flex-direction:column-reverse;text-align:center;padding:36px 0}
+      .hero-image{width:220px;height:220px}
+    }
+
+    /* ---------- SECTIONS ---------- */
+    section{padding:64px 20px}
+    section .wrap{max-width:900px}
+    section h2{text-align:center;margin-bottom:24px;color:var(--primary);font-size:26px}
+
+    .about p{font-size:17px;text-align:center;color:var(--text);opacity:.95}
+
+    /* ---------- SKILLS ---------- */
+    .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+    .skill{background:var(--card);padding:22px;border-radius:12px;text-align:center;box-shadow:0 6px 20px rgba(16,32,39,0.06);font-weight:600;color:var(--primary)}
+
+    /* ---------- EXPERIENCE ---------- */
+    .experience{background:var(--card);padding:22px;border-radius:12px;box-shadow:0 6px 20px rgba(16,32,39,0.06)}
+    .experience h3{color:var(--primary);margin-bottom:8px}
+
+    /* ---------- CONTACT ---------- */
+    .contact{text-align:center}
+    .contact button{margin-top:15px;padding:12px 25px;border:none;border-radius:8px;background:var(--primary);color:#fff;font-size:16px;cursor:pointer}
+    .contact button:hover{background:var(--primary-700)}
+
+    /* ---------- FOOTER ---------- */
+    footer{background:linear-gradient(90deg,var(--primary),var(--accent));color:#fff;padding:28px 0;margin-top:36px;text-align:center;border-top-left-radius:10px;border-top-right-radius:10px}
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <h1>Najmo</h1>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-content">
+      <h2>Hello, I’m Najmo</h2>
+      <p class="lead">A compassionate and dedicated nurse focused on providing high-quality patient care.</p>
+      <p>Fadlan isoo wac — I'm available for shifts, internships, and nursing opportunities.</p>
+      <p><a href="#contact" class="btn-primary">Contact Me</a></p>
+    </div>
+    <div class="hero-image-wrap">
+      <img src="assets/bg.jpeg" alt="Hero image" class="hero-image">
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a nurse with a strong passion for healthcare, patient safety, and compassionate care.
+      I enjoy working in team environments and supporting patients physically and emotionally.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">Patient Care</div>
+      <div class="skill">Vital Signs Monitoring</div>
+      <div class="skill">Medication Administration</div>
+      <div class="skill">Infection Control</div>
+      <div class="skill">Communication</div>
+      <div class="skill">Teamwork</div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="experience">
+      <h3>Nurse</h3>
+      <p><strong>Healthcare Facility</strong> — Present</p>
+      <p>
+        • Provided compassionate patient care<br>
+        • Assisted doctors and healthcare teams<br>
+        • Maintained patient records and safety standards
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Click the button to see a message.</p>
+    <button onclick="showMessage()">Contact Me</button>
+    <p id="message" style="margin-top:15px; font-weight:bold;"></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Najmo | Nursing Portfolio</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").innerText =
+        "Thank you for visiting my portfolio!";
+    }
+  </script>
+
+</body>
+</html>
